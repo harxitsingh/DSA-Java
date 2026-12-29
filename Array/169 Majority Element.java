@@ -9,7 +9,6 @@ If count becomes 0 → change candidate.
 If same element → count++
 Else → count--
 
-
 Time Complexity: O(n)
 Space Complexity: O(1)
 */
