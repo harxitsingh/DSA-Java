@@ -4,6 +4,8 @@
 // whose sum does not exceed that query.
 // Example: nums = [4,5,2,1], queries = [3,10,21]
 // Expected: [2,3,4]
+// Edge cases to test: query below the smallest element, query equal to
+// a prefix sum, and query large enough to include every element.
 
 class LC2389_LongestSubsequence {
     public int[] answerQueries(int[] nums, int[] queries) {
