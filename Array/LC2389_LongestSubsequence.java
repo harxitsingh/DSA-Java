@@ -7,6 +7,8 @@
 
 class LC2389_LongestSubsequence {
     public int[] answerQueries(int[] nums, int[] queries) {
+        // Approach: Sort the array in ascending order, then use prefix sums.
+        // For each query, use binary search to find how many elements fit.
         // TODO: Implement the solution.
         throw new UnsupportedOperationException("Not implemented yet");
     }
